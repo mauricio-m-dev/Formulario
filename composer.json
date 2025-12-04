@@ -1,0 +1,16 @@
+{
+    "name": "mauricio/form",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Mauricio\\Form\\": "Formularios/",
+            "Controller\\": "Controller/",
+            "Model\\": "Model/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=8.0",
+        "ext-mbstring": "*"
+    }
+}
